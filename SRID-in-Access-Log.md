@@ -14,5 +14,5 @@ $Env:WLSPASS="Passw0rd"
 $Env:WLSCONN="t3://localhost:8000"
 $Env:ELF_FIELDS="date time cs-method cs-uri sc-status cs-username cs(user-agent) s-ip c-ip time-taken bytes x-SRIDLogField)"
 
-$Env:UTIL_DIR\setup\srid-setup.ps1
+. $Env:UTIL_DIR\setup\srid-setup.ps1
 ```
