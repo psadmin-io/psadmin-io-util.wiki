@@ -1,10 +1,9 @@
 This wiki will help us document `psadmin-io-util`. Find the lise of utilities in the sidebar. Feel free to contribute!
 
 # Instructions
-## Deploy
 Steps to deploy `psadmin-io-util` to a PeopleSoft environment. Further configuration will be needed to use each utility. Please review each utility's wiki page for further details.
 
-### PowerShell
+## PowerShell
 ```
 # Deploying psadmin-io-util
 
@@ -27,7 +26,7 @@ git clone https://github.com/psadmin-io/psadmin-io-util.git $Env:UTIL_DIR
 . $Env:UTIL_DIR\compile.ps1
 
 ```
-### Bash
+## Bash
 ```
 TODO
 ```
