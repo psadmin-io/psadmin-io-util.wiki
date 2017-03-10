@@ -6,7 +6,7 @@ This wiki will help us document `psadmin-io-util`. Feel free to contribute.
 
 # Instructions
 ## Deploy
-Quick example showing how to deploy these utilities. 
+Steps to deploy `psadmin-io-util` to a PeopleSoft environment. Further configuration will be needed to use each utility. Please review each utility's wiki page for further details.
 
 ```
 # install git
@@ -19,9 +19,4 @@ git clone https://github.com/psadmin-io/psadmin-io-util.git
 ## add classpath
 ## compile 
 ## create elf jar
-# setup weblogic
-## filter in web.xml
-## elf logging
-# bounce
-
 ```
