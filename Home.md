@@ -1,8 +1,4 @@
-This wiki will help us document `psadmin-io-util`. Feel free to contribute.
-
-# Utilities
-* [[Disable PS_TOKEN]]
-* [[SRID in Access Log]]
+This wiki will help us document `psadmin-io-util`. Find the lise of utilities in the sidebar. Feel free to contribute!
 
 # Instructions
 ## Deploy
