@@ -2,7 +2,7 @@ This utility places the SRID in the access log, which is used for log correlatio
 
 # Setup
 ## PowerShell
-Simply copy and paste this into your Git Shell to install
+Simply copy and paste this into your Git Shell to setup
 ```
 # setup srid in access log
 $Env:DPK_BASE="e:\psoft"
