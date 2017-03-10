@@ -10,7 +10,7 @@ Steps to deploy `psadmin-io-util` to a PeopleSoft environment. Further configura
 
 ## PowerShell
 ```
-# Installing psadmin-io-util
+# Setup psadmin-io-util
 # Simply copy and paste this into your Git Shell to install
 
 # check git
