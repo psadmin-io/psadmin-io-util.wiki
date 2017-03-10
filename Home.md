@@ -12,8 +12,8 @@ Steps to deploy `psadmin-io-util` to a PeopleSoft environment. Further configura
 # install git
 # setup env vars
 # clone repo
-cd %PS_HOME_CUST%\sdk
-git clone https://github.com/psadmin-io/psadmin-io-util.git 
+[Void][System.IO.Directory]::CreateDirectory("$Env:PS_CUST_HOME\sdk")
+git clone https://github.com/psadmin-io/psadmin-io-util.git $Env:PS_CUST_HOME\sdk\psadmin-io-util
 # compile
 ## set weblogic env
 ## add classpath
