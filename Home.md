@@ -6,6 +6,7 @@ Steps to deploy `psadmin-io-util` to a PeopleSoft environment. Further configura
 ## PowerShell
 ```
 # Deploying psadmin-io-util
+# Copy and paste this into your Git Shell
 
 # check git
 git --version
