@@ -9,9 +9,9 @@ Steps to deploy `psadmin-io-util` to a PeopleSoft environment. Further configura
 * Access to `PS_PIA_HOME` for compile dependencies 
 
 ## PowerShell
+Simply copy and paste this into your Git Shell to setup
 ```
-# Setup psadmin-io-util
-# Simply copy and paste this into your Git Shell to install
+# setup psadmin-io-util
 
 # check git
 git --version
