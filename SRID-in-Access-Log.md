@@ -2,7 +2,9 @@ This utility places the SRID in the access log, which is used for log correlatio
 
 # Deploy
 ```
-# deploy psadmin-io-util
-# add filter to web.xml
-# turn on access log, extended logging, add SRID log field to format string
+$Env:DPK_BASE="e:\psoft"
+$Env:PS_CUST_HOME="$Env:DPK_BASE\pt\ps_cust_home"
+$Env:UTIL_DIR="$Env:PS_CUST_HOME\sdk\psadmin-io-util"
+
+$Env:UTIL_DIR\setup\srid-setup.ps1
 ```
