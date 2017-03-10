@@ -9,7 +9,7 @@ Steps to deploy `psadmin-io-util` to a PeopleSoft environment. Further configura
 * Access to `PS_PIA_HOME` for compile dependencies 
 
 ## PowerShell
-Simply copy and paste this into your Git Shell to setup
+Simply copy and paste this into your Git Shell to setup. Edit variables as needed.
 ```
 # setup psadmin-io-util
 
@@ -17,7 +17,6 @@ Simply copy and paste this into your Git Shell to setup
 git --version
 
 # set environment variables
-# TODO - require these to be set vs. defaults?
 $Env:DPK_BASE="e:\psoft"
 $Env:PS_CUST_HOME="$Env:DPK_BASE\pt\ps_cust_home"
 $Env:PS_PIA_HOME="$Env:PS_CFG_HOME\webserv\peoplesoft" 
