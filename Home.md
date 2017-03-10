@@ -10,7 +10,8 @@ Steps to deploy `psadmin-io-util` to a PeopleSoft environment. Further configura
 
 ```
 # install git
-# setup env vars
+# set environment variables
+## PS_CUST_HOME
 # clone repo
 [Void][System.IO.Directory]::CreateDirectory("$Env:PS_CUST_HOME\sdk")
 git clone https://github.com/psadmin-io/psadmin-io-util.git $Env:PS_CUST_HOME\sdk\psadmin-io-util
