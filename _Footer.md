@@ -1,1 +1,1 @@
-Questions? Join us in `#code` on the [psadmin.io](psadmin.io/community) community.
+Questions? Join us in `#code` on the [psadmin.io](http://psadmin.io/community) community.
