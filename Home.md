@@ -6,8 +6,6 @@ This wiki will help us document `psadmin-io-util`. Feel free to contribute.
 
 # Instructions
 ## Deploy
-
-# Deploy
 Quick example showing how to deploy these utilities. 
 
 ```
