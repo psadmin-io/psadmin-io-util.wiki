@@ -3,6 +3,11 @@ This wiki will help us document `psadmin-io-util`. Find the lise of utilities in
 # Instructions
 Steps to deploy `psadmin-io-util` to a PeopleSoft environment. Further configuration will be needed to use each utility. Please review each utility's wiki page for further details.
 
+## Requirements
+* git install
+* Environment variables set, change as needed
+* `PS_PIA_HOME` installed
+
 ## PowerShell
 ```
 # Installing psadmin-io-util
