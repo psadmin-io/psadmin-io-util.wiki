@@ -28,7 +28,7 @@ $Env:UTIL_DIR="$Env:PS_CUST_HOME\sdk\psadmin-io-util"
 git clone https://github.com/psadmin-io/psadmin-io-util.git $Env:UTIL_DIR
 
 # compile
-$Env:UTIL_DIR\setup\util-compile.ps1
+. $Env:UTIL_DIR\setup\util-compile.ps1
 
 # done
 
