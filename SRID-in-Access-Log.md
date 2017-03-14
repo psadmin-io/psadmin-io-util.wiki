@@ -8,7 +8,6 @@ Simply copy and paste this into your Git Shell to setup
 $Env:PS_CUST_HOME="e:\psoft\pt\ps_cust_home"
 $Env:PS_PIA_HOME="$Env:PS_CFG_HOME\webserv\peoplesoft" 
 $Env:UTIL_DIR="$Env:PS_CUST_HOME\sdk\psadmin-io-util"
-$Env:WL_HOME="e:\psoft\pt\bea\wlserver"
 $Env:WLSADMIN="system"
 $Env:WLSPASS="Passw0rd"
 $Env:WLSCONN="t3://localhost:8000"
