@@ -17,10 +17,9 @@ Simply copy and paste this into your Git Shell to setup. Edit variables as neede
 git --version
 
 # set environment variables
-$Env:DPK_BASE="e:\psoft"
-$Env:PS_CUST_HOME="$Env:DPK_BASE\pt\ps_cust_home"
+$Env:PS_CUST_HOME="e:\psoft\pt\ps_cust_home"
 $Env:PS_PIA_HOME="$Env:PS_CFG_HOME\webserv\peoplesoft" 
-$Env:WL_HOME="$Env:DPK_BASE\pt\bea\wlserver"
+$Env:WL_HOME="e:\psoft\pt\bea\wlserver"
 $Env:UTIL_DIR="$Env:PS_CUST_HOME\sdk\psadmin-io-util"
 
 # clone repo
