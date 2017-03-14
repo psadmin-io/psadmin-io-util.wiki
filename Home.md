@@ -22,6 +22,10 @@ $Env:PS_PIA_HOME="$Env:PS_CFG_HOME\webserv\peoplesoft"
 $Env:WL_HOME="e:\psoft\pt\bea\wlserver"
 $Env:UTIL_DIR="$Env:PS_CUST_HOME\sdk\psadmin-io-util"
 
+$Env:WLSADMIN="system"
+$Env:WLSPASS="Passw0rd"
+$Env:WLSCONN="t3://localhost:8000"
+
 # clone repo
 [Void][System.IO.Directory]::CreateDirectory("$Env:PS_CUST_HOME\sdk")
 git clone https://github.com/psadmin-io/psadmin-io-util.git $Env:UTIL_DIR
