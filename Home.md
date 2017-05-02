@@ -1,4 +1,4 @@
-This wiki will help us document `psadmin-io-util`. Find the lisT of utilities in the sidebar. Feel free to contribute!
+This wiki will help us document `psadmin-io-util`. Find the list of utilities in the sidebar. Feel free to contribute!
 
 # Instructions
 Steps to deploy `psadmin-io-util` to a PeopleSoft environment. Further configuration will be needed to use each utility. Please review each utility's wiki page for further details.
